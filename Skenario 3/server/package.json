@@ -1,0 +1,26 @@
+{
+  "name": "test-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "coap": "^1.4.1",
+    "coap-packet": "^1.1.1",
+    "cors": "^2.8.5",
+    "dgram": "^1.0.1",
+    "express": "^5.1.0",
+    "firebase": "^11.9.1",
+    "mqtt": "^5.13.1",
+    "mysql2": "^3.14.3",
+    "node-coap-client": "^2.1.0",
+    "ntp-client": "^0.5.3",
+    "readline-sync": "^1.4.10"
+  }
+}
